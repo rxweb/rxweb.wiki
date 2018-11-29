@@ -26,6 +26,6 @@ Within three days, a pull request should be submitted, reviewed, and merged. A r
 Within a week, an issue should be closed for one of three reasons:
 1. The issue was fixed.
 2. The issue was a question or feature request.
-3. The issue was not bright enough to resolve.
+3. The issue was not clear enough to resolve.
 
 
