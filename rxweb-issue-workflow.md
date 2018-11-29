@@ -1,4 +1,3 @@
-# rxweb framework issue workflow
 This page will describe the lifecycle of the issue.
 
 # What is an issue?
